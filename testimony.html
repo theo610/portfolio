@@ -1,0 +1,57 @@
+<!-- testimony.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimony on IIT - Marwen EZZEDDINE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marwen EZZEDDINE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="studies.html">Studies</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimony.html">Testimony on IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <h2>Testimony on the International Institute of Technology (IIT)</h2>
+            <p>The International Institute of Technology (IIT) in Sfax, Tunisia, founded in 2012 as part of the North American Private University, has been pivotal in advancing engineering education in the region.<grok-card data-id="9b8715" data-type="citation_card" ></grok-card><grok-card data-id="d61df7" data-type="citation_card" ></grok-card><grok-card data-id="307056" data-type="citation_card" ></grok-card> IIT offers specialized programs in engineering disciplines, computer sciences, and related fields like project management, with courses in English and French to prepare students for global opportunities. Although my primary education was at ISIMM, I appreciate IIT's commitment to combining theory and practice, equipping students with solid frameworks for innovation in technology. Their involvement in research projects like ENHANCE further highlights their dedication to modernizing industry through education. I highly recommend IIT for aspiring engineers seeking a blend of national and international perspectives.</p>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Marwen EZZEDDINE</p>
+    </footer>
+    <script>
+  let lastScrollTop = 0;
+  const header = document.querySelector('header');
+
+  window.addEventListener('scroll', () => {
+    let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+    if (currentScroll > lastScrollTop && currentScroll > 140) {
+      // scrolling down + scrolled past ~140px → hide
+      header.style.transform = 'translateY(-100%)';
+    } else {
+      // scrolling up → show
+      header.style.transform = 'translateY(0)';
+    }
+
+    lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+  }, { passive: true });
+</script>
+</body>
+
+</html>

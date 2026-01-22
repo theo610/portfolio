@@ -1,0 +1,116 @@
+<!-- experience.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience - Marwen EZZEDDINE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marwen EZZEDDINE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="studies.html">Studies</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimony.html">Testimony on IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Professional Experience</h2>
+            <div class="timeline">
+                <!-- Most recent first -->
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <h3>Research Internship – Mobile Application Developer</h3>
+                        <span class="date">February 2025 – May 2025</span>
+                    </div>
+                    <p class="company">Centre de Recherche en Microélectronique et Nanotechnologie (CRMN), Sousse Technopole</p>
+                    <ul class="highlights">
+                        <li>Developed a cross-platform mobile application using <strong>Flutter</strong> for real-time workplace issue reporting.</li>
+                        <li>Implemented features including ticket creation, status tracking, notifications, and resolution workflows.</li>
+                        <li>Focused on improving internal communication, transparency, and operational efficiency for organizational use.</li>
+                        <li>Collaborated with researchers on integrating the app into microelectronics/nanotech-related workflows.</li>
+                    </ul>
+                    <!-- <img src="crmn-internship-cert.jpg" alt="CRMN Internship Certificate" class="cert-img"> -->
+                </div>
+
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <h3>Web Development Internship – Full-Stack Contributor</h3>
+                        <span class="date">June 2024 – July 2024</span>
+                    </div>
+                    <p class="company">PIXIMIND – Web & Mobile Development Agency, Tunisia</p>
+                    <ul class="highlights">
+                        <li>Worked in the CMS & Web Development department on client projects for offshore partners.</li>
+                        <li>Utilized <strong>WordPress</strong> (backend: custom themes, plugins, content management) and <strong>React.js</strong> (dynamic, responsive front-end interfaces).</li>
+                        <li>Contributed to building modern, user-centric websites and web applications with clean code and performance optimization.</li>
+                        <li>Gained hands-on experience in full project lifecycle from requirements to deployment in an agency environment.</li>
+                    </ul>
+                    <!-- <img src="piximind-internship.jpg" alt="PIXIMIND Internship" class="cert-img"> -->
+                </div>
+
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <h3>End-of-Year Capstone Project – Online Learning Platform</h3>
+                        <span class="date">2023 – 2024</span>
+                    </div>
+                    <p class="company">Higher Institute of Computer Science and Mathematics of Monastir (ISIMM)</p>
+                    <ul class="highlights">
+                        <li>Led development of a full-featured web-based learning management system using modern web technologies.</li>
+                        <li>Implemented core functionalities: course creation/management, user authentication, interactive content delivery, progress tracking, and engagement tools.</li>
+                        <li>Applied software engineering best practices (architecture design, version control, testing) to deliver a scalable educational platform.</li>
+                    </ul>
+                    <!-- Add GitHub link if public: <a href="https://github.com/your-repo/learning-platform" class="project-link">View Project →</a> -->
+                </div>
+
+                <div class="experience-entry">
+                    <div class="entry-header">
+                        <h3>Software Development Internship</h3>
+                        <span class="date">July 2023</span>
+                    </div>
+                    <p class="company">ABS COMPUTER, Sfax, Tunisia</p>
+                    <ul class="highlights">
+                        <li>Developed a desktop business financial management application using <strong>WINDEV</strong> (rapid application development platform).</li>
+                        <li>Built modules for accounting, invoicing, expense tracking, financial reporting, and budgeting.</li>
+                        <li>Focused on creating intuitive UI, robust data handling, and reliable performance for small-to-medium business use.</li>
+                    </ul>
+                    <!-- <img src="abs-internship-cert.jpg" alt="ABS COMPUTER Internship" class="cert-img"> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marwen EZZEDDINE</p>
+    </footer>
+
+    <script>
+      let lastScrollTop = 0;
+      const header = document.querySelector('header');
+
+      window.addEventListener('scroll', () => {
+        let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (currentScroll > lastScrollTop && currentScroll > 140) {
+          header.style.transform = 'translateY(-100%)';
+        } else {
+          header.style.transform = 'translateY(0)';
+        }
+
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+      }, { passive: true });
+    </script>
+</body>
+</html>

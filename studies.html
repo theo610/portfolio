@@ -1,0 +1,99 @@
+<!-- studies.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studies - Marwen EZZEDDINE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marwen EZZEDDINE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="studies.html">Studies</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimony.html">Testimony on IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Subjects Studied and Projects</h2>
+            <p>Throughout my academic journey, I have studied a wide range of subjects in Computer Science and Software Engineering, including algorithms, data structures, programming paradigms, database management, software architecture, requirements engineering, and project management. These courses provided a solid foundation in developing systematic and disciplined software systems.</p>
+
+            <h3>Key Projects & Experiences</h3>
+            <div class="timeline">
+                <div class="project-entry">
+                    <div class="entry-header">
+                        <h3>Online Learning Platform</h3>
+                        <span class="date">End-of-Year Project, 2023–2024</span>
+                    </div>
+                    <p class="subtitle">Capstone Web Application</p>
+                    <p>Developed a full-featured web-based learning management system using modern web technologies. The platform enables interactive education, user engagement, course management, progress tracking, and multimedia content delivery.</p>
+                    <!-- <img src="lms-screenshot.jpg" alt="Online Learning Platform interface" class="project-img"> -->
+                </div>
+
+                <div class="project-entry">
+                    <div class="entry-header">
+                        <h3>Workplace Issue Reporting Mobile Application</h3>
+                        <span class="date">Research Internship @ CRMN, 2025</span>
+                    </div>
+                    <p class="subtitle">Cross-platform Mobile App (Flutter)</p>
+                    <p>Built a mobile app for streamlined workplace issue reporting. Features include real-time ticket submission, status tracking, notifications, and resolution workflows — aimed at improving communication, transparency, and operational efficiency within organizations.</p>
+                    <!-- <img src="issue-reporting-app.jpg" alt="Mobile app for workplace issue reporting" class="project-img"> -->
+                </div>
+
+                <div class="project-entry">
+                    <div class="entry-header">
+                        <h3>Business Financial Management Application</h3>
+                        <span class="date">Internship @ ABS COMPUTER, July 2023</span>
+                    </div>
+                    <p class="subtitle">Desktop Application (WINDEV)</p>
+                    <p>Developed a desktop application for managing business finances, including accounting, invoicing, expense tracking, reporting, and budgeting tools. Built with WINDEV, focusing on performance, user-friendly interfaces, and robust data handling.</p>
+                    <!-- <img src="financial-app-windev.jpg" alt="Financial management application interface" class="project-img"> -->
+                </div>
+
+                <div class="project-entry">
+                    <div class="entry-header">
+                        <h3>CMS & Web Development Internship</h3>
+                        <span class="date">PIXIMIND, June–July 2024</span>
+                    </div>
+                    <p class="subtitle">WordPress + React.js</p>
+                    <p>Worked on website development using WordPress as the backend (content management, custom themes/plugins) and React.js for modern, dynamic front-end interfaces. Contributed to building responsive, user-centric web experiences and integrating APIs.</p>
+                    <!-- <img src="web-dev-internship.jpg" alt="Website developed during PIXIMIND internship" class="project-img"> -->
+                </div>
+            </div>
+
+            <!-- You can expand with more TPs, subjects, or technologies if needed -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marwen EZZEDDINE</p>
+    </footer>
+
+    <script>
+      let lastScrollTop = 0;
+      const header = document.querySelector('header');
+      window.addEventListener('scroll', () => {
+        let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+        if (currentScroll > lastScrollTop && currentScroll > 140) {
+          header.style.transform = 'translateY(-100%)';
+        } else {
+          header.style.transform = 'translateY(0)';
+        }
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+      }, { passive: true });
+    </script>
+</body>
+</html>

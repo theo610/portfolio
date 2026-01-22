@@ -1,0 +1,97 @@
+<!-- education.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education - Marwen EZZEDDINE</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Marwen EZZEDDINE</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="education.html">Education</a></li>
+                <li><a href="skills.html">Skills</a></li>
+                <li><a href="experience.html">Experience</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="studies.html">Studies</a></li>
+                <li><a href="passions.html">Passions</a></li>
+                <li><a href="quiz.html">Quiz</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="testimony.html">Testimony on IIT</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Education</h2>
+            <div class="timeline">
+                <div class="education-entry">
+                    <div class="entry-header">
+                        <h3>Bachelor's Degree in Software Engineering</h3>
+                        <span class="date">2023 – 2025</span>
+                    </div>
+                    <p class="institution">Higher Institute of Computer Science and Mathematics of Monastir (ISIMM), University of Monastir</p>
+                    <p>Focused on the full software development lifecycle: requirements engineering, software architecture, design patterns, project management, algorithms, databases, and modern programming paradigms. Built strong foundations for professional software development and system design.</p>
+                    <!-- <img src="diploma-isimm.jpg" alt="ISIMM Bachelor's Diploma" class="diploma-img"> -->
+                </div>
+
+                <div class="education-entry">
+                    <div class="entry-header">
+                        <h3>Bachelor's Degree in Computer Science</h3>
+                        <span class="date">2022 – 2023</span>
+                    </div>
+                    <p class="institution">Higher Institute of Applied Sciences and Technology of Mateur (ISSAT Mateur)</p>
+                    <p>Gained core knowledge in computer science fundamentals, programming, data structures, networking, and applied technologies as a strong preparatory phase for advanced software engineering studies.</p>
+                    <!-- <img src="diploma-issat-mateur.jpg" alt="ISSAT Mateur Bachelor's Diploma" class="diploma-img"> -->
+                </div>
+
+                <div class="education-entry">
+                    <div class="entry-header">
+                        <h3>Accelerated Training Program – AREA 2.0</h3>
+                        <span class="date">December 2023</span>
+                    </div>
+                    <p class="institution">Cybersecurity Training & Capture The Flag (CTF) Competition</p>
+                    <p>Participated in intensive cybersecurity training, including ethical hacking techniques, vulnerability assessment, and defensive strategies. Competed in a CTF event, sharpening problem-solving and real-time security analysis skills in simulated environments.</p>
+                    <!-- Certificate or badge image can go here -->
+                </div>
+
+                <div class="education-entry">
+                    <div class="entry-header">
+                        <h3>High School Diploma in Mathematics</h3>
+                        <span class="date">2022</span>
+                    </div>
+                    <p class="institution">Secondary Education (with honors)</p>
+                    <p>Graduated with distinction, developing a solid mathematical foundation critical for algorithms, logic, and computational thinking in computer science.</p>
+                    <!-- <img src="bac-math.jpg" alt="High School Diploma" class="diploma-img"> -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Marwen EZZEDDINE</p>
+    </footer>
+
+    <script>
+      let lastScrollTop = 0;
+      const header = document.querySelector('header');
+
+      window.addEventListener('scroll', () => {
+        let currentScroll = window.pageYOffset || document.documentElement.scrollTop;
+
+        if (currentScroll > lastScrollTop && currentScroll > 140) {
+          header.style.transform = 'translateY(-100%)';
+        } else {
+          header.style.transform = 'translateY(0)';
+        }
+
+        lastScrollTop = currentScroll <= 0 ? 0 : currentScroll;
+      }, { passive: true });
+    </script>
+</body>
+</html>
